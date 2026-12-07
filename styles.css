@@ -1,0 +1,161 @@
+:root {
+--brand: #713453;
+--background: #fff8fb;
+--text: #29212a;
+--font-main: Arial, sans-serif;
+}
+
+/* Jewelry Boutique Contact Page */
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: var(--font-main);
+background-color: var(--background);
+color: var(--text);
+line-height: 1.6;
+}
+
+header {
+background-color: var(--brand);
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+nav a {
+color: white;
+margin: 10px;
+text-decoration: underline;
+}
+
+main {
+max-width: 700px;
+margin: 30px auto;
+padding: 25px;
+}
+
+h2 {
+color: var(--brand);
+}
+
+.form-group {
+margin-bottom: 20px;
+}
+
+.form-group label {
+display: block;
+margin-bottom: 8px;
+font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+width: 100%;
+padding: 12px;
+border: 2px solid #765467;
+border-radius: 6px;
+background-color: white;
+color: #29212a;
+font: inherit;
+}
+
+fieldset {
+margin-bottom: 20px;
+padding: 15px;
+border: 2px solid #765467;
+border-radius: 6px;
+}
+
+legend {
+font-weight: bold;
+}
+
+fieldset label {
+display: block;
+margin: 10px 0;
+}
+
+.hint {
+color: #554450;
+font-size: 14px;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+nav a:focus-visible {
+outline: 3px solid #8a2458;
+outline-offset: 3px;
+}
+
+button {
+background-color: #713453;
+color: white;
+padding: 12px 24px;
+border: none;
+border-radius: 6px;
+font: inherit;
+font-weight: bold;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #55253d;
+}
+
+footer {
+background-color: #713453;
+color: white;
+text-align: center;
+padding: 15px;
+}
+
+/* Hide jewelry care tips when clickrd */
+.hidden {
+    display: none;
+}
+
+/* Navigation Menu */
+nav ul {
+list-style: none;
+padding: 0;
+margin: 0;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+text-decoration: underline;
+}
+
+/* Responsive layout */
+@media (min-width: 640px) {
+nav ul {
+flex-direction: row;
+gap: 24px;
+}
+}
+
+@media (max-width: 639px) {
+nav ul {
+flex-direction: column;
+align-items: center;
+gap: 10px;
+}
+}
